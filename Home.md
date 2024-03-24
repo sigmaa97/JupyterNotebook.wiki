@@ -11,14 +11,3 @@
 7. RecordComperator.java
 8. Server.java
 9. TxnState.java
-
-## BTree
-
-Die Klasse BTree ist die Indexstruktur zur Speicherung von Records. Auf BTrees werden alle Datenbankzugriffe durchgeführt.
-
-## Methodenübersicht -und Details
-
-### drop
-
-
-
